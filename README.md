@@ -30,7 +30,7 @@ A sustainable service booking platform that connects users with eco-friendly ser
 
 1. **Clone the repository**
    ```bash
-   git clone <repository-url>
+   git clone https://github.com/zerrri/ecoconnect
    cd ecoconnect
    ```
 
